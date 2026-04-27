@@ -26,7 +26,7 @@ public class BinarySearchTree {
             current.right = insert(current.right, player);
 
         } else {
-            System.out.println("Ranking já existe na árvore: " + player.getRanking());
+            current.right = insert(current.right, player);
         }
 
         return current;
